@@ -1,16 +1,42 @@
-## Hi there 👋
+Developer and video editor. I work on small, focused fixes and tools in open-source projects.
+Python, Git and video tooling — every change comes with a test and a measured number.
 
-<!--
-**abdoropa505-maker/abdoropa505-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## من أنا
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+مطوّر ومونتير فيديو. بشتغل على إصلاحات وأدوات صغيرة في مشاريع مفتوحة المصدر: أفهم المشكلة، أقيسها، وأصلّحها في تغيير واحد صغير معاه اختبار.
+
+## مساهمات مدموجة
+
+١٥ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
+
+| # | الوصف |
+|---:|---|
+| [#4224](https://github.com/tiann/iDroid/pull/4224) | فحص الترويسات: يسمّي المشكلة في ترويسة SPDX اللي اتغيّرت |
+| [#4208](https://github.com/tiann/iDroid/pull/4208) | تحضير الإطار: إعادة محاولة تحديث فهرس أيقونات ماك لما بيفشل |
+| [#4165](https://github.com/tiann/iDroid/pull/4165) | اللوحة: تقرا سطر الأمر كله قبل ما تفتح اللينك |
+| [#3922](https://github.com/tiann/iDroid/pull/3922) | فحص الترويسات: يمسك ترويسة ترخيص اتشالت من ملف موجود |
+| [#3921](https://github.com/tiann/iDroid/pull/3921) | لوحة الويب: ترد على جسم تحكّم اللوحة ما تقدرش تستخدمه |
+| [#3919](https://github.com/tiann/iDroid/pull/3919) | الأدوات: تسمّي المشكلة بدل ما تطبع traceback |
+| [#3918](https://github.com/tiann/iDroid/pull/3918) | اللوحة: تقول لما الأمر ما عملش أي حاجة |
+| [#3917](https://github.com/tiann/iDroid/pull/3917) | بناء الـAPK: تشغيل فحص تسريب الـAPI المخفي على Windows SDK |
+| [#3916](https://github.com/tiann/iDroid/pull/3916) | بناء الـAPK: تحافظ على jar اسمه فيه مسافة كقطعة واحدة |
+| [#3915](https://github.com/tiann/iDroid/pull/3915) | الموقع: يعرض أحدث إصدار فيه APK |
+| [#3914](https://github.com/tiann/iDroid/pull/3914) | اللوحة: تبلّغ عن مدد استماع غلط بدل ما تقع |
+| [#3913](https://github.com/tiann/iDroid/pull/3913) | CI: تشغيل اختبارات بايثون المحلية على تغييرات المصدر بس |
+| [#3792](https://github.com/tiann/iDroid/pull/3792) | البناء: يبلّغ عن البناء الفاشل ويفحص مدخلات تجميع الـAPK |
+| [#3702](https://github.com/tiann/iDroid/pull/3702) | اللوحة وفحص IPA وisa_census: تقول إيه اللي حصل غلط بدل ما تقع أو متقولش حاجة |
+| [#3589](https://github.com/tiann/iDroid/pull/3589) | اللوحة وCI: تقول اللينك خلص ليه، وتلاقي جذر المستودع من أي عمق |
+
+## مشاريع
+
+| المشروع | إيه هو |
+|---|---|
+| [aman-rules](https://github.com/abdoropa505-maker/aman-rules) | قواعد أمان للكود والحساب والأسرار — ١٦ قاعدة وأداة قياس واحدة (علني، MIT) |
+| [rabaa-rule](https://github.com/abdoropa505-maker/rabaa-rule) | خمس قواعد لتنظيم الكود، كل واحدة مُختبَرة بدقة مقاسة (علني) |
+| rules-toolkit | ٧ ملفات قواعد و٦ أدوات قياس للكود والسكريبت والقافية والصوت والفيديو والصورة (خاص) |
+
+## أدوات
+
+Python · Git · ffmpeg · Linux · أدوات مونتاج وفيديو
