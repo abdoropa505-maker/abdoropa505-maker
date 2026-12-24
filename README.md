@@ -9,10 +9,11 @@ Python, Git and video tooling — every change comes with a test and a measured 
 
 ## مساهمات مدموجة
 
-١٥ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
+١٦ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
 
 | # | الوصف |
 |---:|---|
+| [#4244](https://github.com/tiann/iDroid/pull/4244) | fcntl: يرد على `F_ADDFILESIGS_FOR_DYLD_SIM` بنهاية النطاق الموقّع بدل ما يرجّع نجاح ويسيب القيمة زي ما هي |
 | [#4224](https://github.com/tiann/iDroid/pull/4224) | فحص الترويسات: يسمّي المشكلة في ترويسة SPDX اللي اتغيّرت |
 | [#4208](https://github.com/tiann/iDroid/pull/4208) | تحضير الإطار: إعادة محاولة تحديث فهرس أيقونات ماك لما بيفشل |
 | [#4165](https://github.com/tiann/iDroid/pull/4165) | اللوحة: تقرا سطر الأمر كله قبل ما تفتح اللينك |
