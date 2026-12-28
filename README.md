@@ -9,7 +9,7 @@ Python, Git and video tooling — every change comes with a test and a measured 
 
 ## مساهمات مدموجة
 
-١٦ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
+١٨ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
 
 | # | الوصف |
 |---:|---|
@@ -29,6 +29,8 @@ Python, Git and video tooling — every change comes with a test and a measured 
 | [#3792](https://github.com/tiann/iDroid/pull/3792) | البناء: يبلّغ عن البناء الفاشل ويفحص مدخلات تجميع الـAPK |
 | [#3702](https://github.com/tiann/iDroid/pull/3702) | اللوحة وفحص IPA وisa_census: تقول إيه اللي حصل غلط بدل ما تقع أو متقولش حاجة |
 | [#3589](https://github.com/tiann/iDroid/pull/3589) | اللوحة وCI: تقول اللينك خلص ليه، وتلاقي جذر المستودع من أي عمق |
+| [#5457](https://github.com/tiann/iDroid/pull/5457) | docs: say how to capture a system daemon's unified log — merged, 28/12/2026 |
+| [#4715](https://github.com/tiann/iDroid/pull/4715) | kevent: arm a socket that was connected elsewhere — merged, 28/12/2026 |
 
 ## مشاريع
 
