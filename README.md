@@ -5,7 +5,7 @@ If there's an issue that's been open too long, I'll take a look.
 
 - Java · Android
 - GDScript · Godot 4
-- Python · C# · JavaScript
+- Python
 - Fixes come with tests
 
 Open an issue in any of my repos and I'll reply.
@@ -42,14 +42,6 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 | [#3589](https://github.com/tiann/iDroid/pull/3589) | اللوحة وCI: تقول اللينك خلص ليه، وتلاقي جذر المستودع من أي عمق |
 | [#5457](https://github.com/tiann/iDroid/pull/5457) | docs: say how to capture a system daemon's unified log — merged, 28/12/2026 |
 | [#4715](https://github.com/tiann/iDroid/pull/4715) | kevent: arm a socket that was connected elsewhere — merged, 28/12/2026 |
-
-## مشاريع
-
-| المشروع | إيه هو |
-|---|---|
-| [aman-rules](https://github.com/abdoropa505-maker/aman-rules) | قواعد أمان للكود والحساب والأسرار — ١٦ قاعدة وأداة قياس واحدة (علني، MIT) |
-| [rabaa-rule](https://github.com/abdoropa505-maker/rabaa-rule) | خمس قواعد لتنظيم الكود، كل واحدة مُختبَرة بدقة مقاسة (علني) |
-| rules-toolkit | ٧ ملفات قواعد و٦ أدوات قياس للكود والسكريبت (خاص) |
 
 ## أدوات
 
