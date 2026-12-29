@@ -1,11 +1,21 @@
-Developer and video editor. I work on small, focused fixes and tools in open-source projects.
-Python, Git and video tooling — every change comes with a test and a measured number.
+Available for work
+
+I fix bugs and ship features in Android/Java and Godot projects.
+If there's an issue that's been open too long, I'll take a look.
+
+- Android · Java
+- Godot 4 tools
+- Fixes come with tests
+
+Open an issue in any of my repos and I'll reply.
 
 ---
 
+Developer. Small, focused fixes and tools in open-source projects: Android/Java and Godot, each change with a test and a measured number.
+
 ## من أنا
 
-مطوّر ومونتير فيديو. بشتغل على إصلاحات وأدوات صغيرة في مشاريع مفتوحة المصدر: أفهم المشكلة، أقيسها، وأصلّحها في تغيير واحد صغير معاه اختبار.
+مطوّر. بشتغل على إصلاحات وأدوات صغيرة في مشاريع مفتوحة المصدر في أندرويد وجافا وأدوات Godot: أفهم المشكلة، أقيسها، وأصلّحها في تغيير واحد صغير معاه اختبار.
 
 ## مساهمات مدموجة
 
@@ -38,8 +48,8 @@ Python, Git and video tooling — every change comes with a test and a measured 
 |---|---|
 | [aman-rules](https://github.com/abdoropa505-maker/aman-rules) | قواعد أمان للكود والحساب والأسرار — ١٦ قاعدة وأداة قياس واحدة (علني، MIT) |
 | [rabaa-rule](https://github.com/abdoropa505-maker/rabaa-rule) | خمس قواعد لتنظيم الكود، كل واحدة مُختبَرة بدقة مقاسة (علني) |
-| rules-toolkit | ٧ ملفات قواعد و٦ أدوات قياس للكود والسكريبت والقافية والصوت والفيديو والصورة (خاص) |
+| rules-toolkit | ٧ ملفات قواعد و٦ أدوات قياس للكود والسكريبت (خاص) |
 
 ## أدوات
 
-Python · Git · ffmpeg · Linux · أدوات مونتاج وفيديو
+Android · Java · Godot 4 · C++ · Python · Git · Linux
