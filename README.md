@@ -3,8 +3,9 @@ Available for work
 I fix bugs and ship features in Android/Java and Godot projects.
 If there's an issue that's been open too long, I'll take a look.
 
-- Android · Java
-- Godot 4 tools
+- Java · Android
+- GDScript · Godot 4
+- Python · C# · JavaScript
 - Fixes come with tests
 
 Open an issue in any of my repos and I'll reply.
