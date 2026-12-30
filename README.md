@@ -20,7 +20,7 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 
 ## مساهمات مدموجة
 
-٢٢ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
+٢٤ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
 
 | # | الوصف |
 |---:|---|
@@ -46,6 +46,8 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 | [#5503](https://github.com/tiann/iDroid/pull/5503) | tests/host: ربط الـstubs اللي كانت تستات الـhost ناقصاها — مدموج 28/12/2026 |
 | [#5157](https://github.com/tiann/iDroid/pull/5157) | app/SendActivity: نسخ كل بايت بيوصله من stream المزوّد — مدموج 28/12/2026 |
 | [#5609](https://github.com/tiann/iDroid/pull/5609) | اللوحة: تحط الشريط والآيلاند على نافذة الكاميرا في الحافة العلوية — مدموج 29/12/2026 |
+| [#5588](https://github.com/tiann/iDroid/pull/5588) | wifi: متقولش للضيف إن فيه شبكة على نطاق ما اتقالهوش عنه — مدموج 30/12/2026 |
+| [#5846](https://github.com/tiann/iDroid/pull/5846) | kernel: تعرض `VOL_CAP_FMT_DOCUMENT_ID` على حجم Data في ماك — مدموج 30/12/2026 |
 
 ## أدوات
 
