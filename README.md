@@ -20,7 +20,7 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 
 ## مساهمات مدموجة
 
-٢٦ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
+٢٩ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
 
 | # | الوصف |
 |---:|---|
@@ -50,6 +50,9 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 | [#5846](https://github.com/tiann/iDroid/pull/5846) | kernel: تعرض `VOL_CAP_FMT_DOCUMENT_ID` على حجم Data في ماك — مدموج 30/12/2026 |
 | [#5575](https://github.com/tiann/iDroid/pull/5575) | kernel: بصمة المهمة صفحاتها هي، مش الصفحات اللي بتتشاركها — مدموج 30/12/2026 |
 | [#5606](https://github.com/tiann/iDroid/pull/5606) | kernel/bsd: كاميرا النظام تدخل ستريم الزوم بمسارها الكامل — مدموج 30/12/2026 |
+| [#5171](https://github.com/tiann/iDroid/pull/5171) | docs: يشرح ليه إشعارات التطبيقات التانية مش بتوصل — مدموج 30/12/2026 |
+| [#5723](https://github.com/tiann/iDroid/pull/5723) | kernel: يفحص مدى ملف المقطع مقابل الملف نفسه، مش مقابل صفر — مدموج 30/12/2026 |
+| [#5747](https://github.com/tiann/iDroid/pull/5747) | tests: تشغيل تستات `gen_*_names` لما الخطة تتغير — مدموج 30/12/2026 |
 
 ## أدوات
 
