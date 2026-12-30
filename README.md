@@ -20,7 +20,7 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 
 ## مساهمات مدموجة
 
-٢٤ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
+٢٦ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، كلهم إصلاحات صغيرة بأرقام مقاسة:
 
 | # | الوصف |
 |---:|---|
@@ -48,6 +48,8 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 | [#5609](https://github.com/tiann/iDroid/pull/5609) | اللوحة: تحط الشريط والآيلاند على نافذة الكاميرا في الحافة العلوية — مدموج 29/12/2026 |
 | [#5588](https://github.com/tiann/iDroid/pull/5588) | wifi: متقولش للضيف إن فيه شبكة على نطاق ما اتقالهوش عنه — مدموج 30/12/2026 |
 | [#5846](https://github.com/tiann/iDroid/pull/5846) | kernel: تعرض `VOL_CAP_FMT_DOCUMENT_ID` على حجم Data في ماك — مدموج 30/12/2026 |
+| [#5575](https://github.com/tiann/iDroid/pull/5575) | kernel: بصمة المهمة صفحاتها هي، مش الصفحات اللي بتتشاركها — مدموج 30/12/2026 |
+| [#5606](https://github.com/tiann/iDroid/pull/5606) | kernel/bsd: كاميرا النظام تدخل ستريم الزوم بمسارها الكامل — مدموج 30/12/2026 |
 
 ## أدوات
 
