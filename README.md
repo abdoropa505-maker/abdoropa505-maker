@@ -20,10 +20,15 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 
 ## مساهمات مدموجة
 
-٧٤ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، و٩٦ في كل المستودعات، كلهم إصلاحات صغيرة بأرقام مقاسة:
+٧٩ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، و١٠٢ في كل المستودعات، كلهم إصلاحات صغيرة بأرقام مقاسة:
 
 | # | الوصف |
 |---:|---|
+| [#6158](https://github.com/tiann/iDroid/pull/6158) | panel: يطلب الصلاحيتين لما يشارك ملف مع الضيف — مدموج 31/12/2026 |
+| [#6156](https://github.com/tiann/iDroid/pull/6156) | panel: يعرض الحجم بالوحدة التالية لما الأصغر يقرأ 1000 — مدموج 31/12/2026 |
+| [#6141](https://github.com/tiann/iDroid/pull/6141) | guest/audio: مايكتبش نبضة haptic على descriptor ثريد تاني قفله — مدموج 31/12/2026 |
+| [#6155](https://github.com/tiann/iDroid/pull/6155) | translations: يكمل الترجمة التركية — مدموج 31/12/2026 |
+| [#6154](https://github.com/tiann/iDroid/pull/6154) | translations: السبع سلاسل اللي أضافتهم آخر ميزتين — مدموج 31/12/2026 |
 | [#6114](https://github.com/tiann/iDroid/pull/6114) | app/camera: يكتب handshake البث من ثريد المُرسل — مدموج 31/12/2026 |
 | [#6102](https://github.com/tiann/iDroid/pull/6102) | Bengali: يكمل ترجمة البنغالية (131 سلسلة) — مدموج 31/12/2026 |
 | [#6101](https://github.com/tiann/iDroid/pull/6101) | Hindi: يكمل ترجمة الهندية (131 سلسلة) — مدموج 31/12/2026 |
@@ -39,11 +44,6 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 | [#5900](https://github.com/tiann/iDroid/pull/5900) | kernel: يعطي منفذ المهمة للمهمة نفسها أو لـuid 0 فقط — مدموج 31/12/2026 |
 | [#6121](https://github.com/tiann/iDroid/pull/6121) | Filipino: يكمل ترجمة الفلبينية (131 سلسلة) — مدموج 31/12/2026 |
 | [#6120](https://github.com/tiann/iDroid/pull/6120) | Malay: يكمل ترجمة الملايوية (131 سلسلة) — مدموج 31/12/2026 |
-| [#6119](https://github.com/tiann/iDroid/pull/6119) | Ukrainian: يكمل ترجمة الأوكرانية (131 سلسلة) — مدموج 31/12/2026 |
-| [#6104](https://github.com/tiann/iDroid/pull/6104) | Korean: يكمل ترجمة الكورية (94 سلسلة) — مدموج 31/12/2026 |
-| [#6103](https://github.com/tiann/iDroid/pull/6103) | Russian: يكمل ترجمة الروسية (207 سلسلة) — مدموج 31/12/2026 |
-| [#6096](https://github.com/tiann/iDroid/pull/6096) | Romanian: يترجم آخر موجة مزايا للرومانية (136 سلسلة) — مدموج 31/12/2026 |
-| [#6089](https://github.com/tiann/iDroid/pull/6089) | translations: يترجم آخر موجة مزايا للتشيكية — مدموج 31/12/2026 |
 
 ## أدوات
 
