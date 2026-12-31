@@ -20,10 +20,11 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 
 ## مساهمات مدموجة
 
-٧٣ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، و٩٤ في كل المستودعات، كلهم إصلاحات صغيرة بأرقام مقاسة:
+٧٤ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، و٩٦ في كل المستودعات، كلهم إصلاحات صغيرة بأرقام مقاسة:
 
 | # | الوصف |
 |---:|---|
+| [#6114](https://github.com/tiann/iDroid/pull/6114) | app/camera: يكتب handshake البث من ثريد المُرسل — مدموج 31/12/2026 |
 | [#6102](https://github.com/tiann/iDroid/pull/6102) | Bengali: يكمل ترجمة البنغالية (131 سلسلة) — مدموج 31/12/2026 |
 | [#6101](https://github.com/tiann/iDroid/pull/6101) | Hindi: يكمل ترجمة الهندية (131 سلسلة) — مدموج 31/12/2026 |
 | [#6095](https://github.com/tiann/iDroid/pull/6095) | Spanish: يترجم آخر موجة مزايا للإسبانية (198 سلسلة) — مدموج 31/12/2026 |
@@ -43,7 +44,6 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 | [#6103](https://github.com/tiann/iDroid/pull/6103) | Russian: يكمل ترجمة الروسية (207 سلسلة) — مدموج 31/12/2026 |
 | [#6096](https://github.com/tiann/iDroid/pull/6096) | Romanian: يترجم آخر موجة مزايا للرومانية (136 سلسلة) — مدموج 31/12/2026 |
 | [#6089](https://github.com/tiann/iDroid/pull/6089) | translations: يترجم آخر موجة مزايا للتشيكية — مدموج 31/12/2026 |
-| [#6086](https://github.com/tiann/iDroid/pull/6086) | translations: يترجم آخر موجة مزايا للبولندية — مدموج 31/12/2026 |
 
 ## أدوات
 
