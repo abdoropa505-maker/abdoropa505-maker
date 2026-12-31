@@ -20,10 +20,11 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 
 ## مساهمات مدموجة
 
-٧٩ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، و١٠٢ في كل المستودعات، كلهم إصلاحات صغيرة بأرقام مقاسة:
+٨٠ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، و١٠٤ في كل المستودعات، كلهم إصلاحات صغيرة بأرقام مقاسة:
 
 | # | الوصف |
 |---:|---|
+| [#6172](https://github.com/tiann/iDroid/pull/6172) | panel: ينسى علامة «اتعمل، لسه ما اتحفظش» لمستند اتمسح — مدموج 31/12/2026 |
 | [#6158](https://github.com/tiann/iDroid/pull/6158) | panel: يطلب الصلاحيتين لما يشارك ملف مع الضيف — مدموج 31/12/2026 |
 | [#6156](https://github.com/tiann/iDroid/pull/6156) | panel: يعرض الحجم بالوحدة التالية لما الأصغر يقرأ 1000 — مدموج 31/12/2026 |
 | [#6141](https://github.com/tiann/iDroid/pull/6141) | guest/audio: مايكتبش نبضة haptic على descriptor ثريد تاني قفله — مدموج 31/12/2026 |
@@ -42,7 +43,6 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 | [#6111](https://github.com/tiann/iDroid/pull/6111) | app/kernel: حقل process متطاير وذيل log مايحسبش طوله غلط — مدموج 31/12/2026 |
 | [#6161](https://github.com/tiann/iDroid/pull/6161) | tests: يبعت الـpid لـtask_port_name بعد #5900 — مدموج 31/12/2026 |
 | [#5900](https://github.com/tiann/iDroid/pull/5900) | kernel: يعطي منفذ المهمة للمهمة نفسها أو لـuid 0 فقط — مدموج 31/12/2026 |
-| [#6121](https://github.com/tiann/iDroid/pull/6121) | Filipino: يكمل ترجمة الفلبينية (131 سلسلة) — مدموج 31/12/2026 |
 | [#6120](https://github.com/tiann/iDroid/pull/6120) | Malay: يكمل ترجمة الملايوية (131 سلسلة) — مدموج 31/12/2026 |
 
 ## أدوات
