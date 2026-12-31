@@ -20,10 +20,21 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 
 ## مساهمات مدموجة
 
-٦٢ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، و٨٢ في كل المستودعات، كلهم إصلاحات صغيرة بأرقام مقاسة:
+٧٣ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، و٩٤ في كل المستودعات، كلهم إصلاحات صغيرة بأرقام مقاسة:
 
 | # | الوصف |
 |---:|---|
+| [#6102](https://github.com/tiann/iDroid/pull/6102) | Bengali: يكمل ترجمة البنغالية (131 سلسلة) — مدموج 31/12/2026 |
+| [#6101](https://github.com/tiann/iDroid/pull/6101) | Hindi: يكمل ترجمة الهندية (131 سلسلة) — مدموج 31/12/2026 |
+| [#6095](https://github.com/tiann/iDroid/pull/6095) | Spanish: يترجم آخر موجة مزايا للإسبانية (198 سلسلة) — مدموج 31/12/2026 |
+| [#6091](https://github.com/tiann/iDroid/pull/6091) | French: يترجم آخر موجة مزايا للفرنسية (164 سلسلة) — مدموج 31/12/2026 |
+| [#6090](https://github.com/tiann/iDroid/pull/6090) | translations: يترجم آخر موجة مزايا للألمانية — مدموج 31/12/2026 |
+| [#6097](https://github.com/tiann/iDroid/pull/6097) | Thai: يكمل ترجمة التايلاندية (131 سلسلة) — مدموج 31/12/2026 |
+| [#6079](https://github.com/tiann/iDroid/pull/6079) | translations: يكمل الترجمة العربية — مدموج 31/12/2026 |
+| [#6142](https://github.com/tiann/iDroid/pull/6142) | guest/dns: مايموتش على مستمِع DNS-SD فاضي — مدموج 31/12/2026 |
+| [#6140](https://github.com/tiann/iDroid/pull/6140) | guest/camera: مايفرّغش طابور الإنكودر وهو محجوب عليه — مدموج 31/12/2026 |
+| [#6111](https://github.com/tiann/iDroid/pull/6111) | app/kernel: حقل process متطاير وذيل log مايحسبش طوله غلط — مدموج 31/12/2026 |
+| [#6161](https://github.com/tiann/iDroid/pull/6161) | tests: يبعت الـpid لـtask_port_name بعد #5900 — مدموج 31/12/2026 |
 | [#5900](https://github.com/tiann/iDroid/pull/5900) | kernel: يعطي منفذ المهمة للمهمة نفسها أو لـuid 0 فقط — مدموج 31/12/2026 |
 | [#6121](https://github.com/tiann/iDroid/pull/6121) | Filipino: يكمل ترجمة الفلبينية (131 سلسلة) — مدموج 31/12/2026 |
 | [#6120](https://github.com/tiann/iDroid/pull/6120) | Malay: يكمل ترجمة الملايوية (131 سلسلة) — مدموج 31/12/2026 |
@@ -33,17 +44,6 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 | [#6096](https://github.com/tiann/iDroid/pull/6096) | Romanian: يترجم آخر موجة مزايا للرومانية (136 سلسلة) — مدموج 31/12/2026 |
 | [#6089](https://github.com/tiann/iDroid/pull/6089) | translations: يترجم آخر موجة مزايا للتشيكية — مدموج 31/12/2026 |
 | [#6086](https://github.com/tiann/iDroid/pull/6086) | translations: يترجم آخر موجة مزايا للبولندية — مدموج 31/12/2026 |
-| [#6085](https://github.com/tiann/iDroid/pull/6085) | translations: يترجم آخر موجة مزايا للهولندية — مدموج 31/12/2026 |
-| [#6084](https://github.com/tiann/iDroid/pull/6084) | translations: يترجم آخر موجة مزايا للبرتغالية البرازيلية — مدموج 31/12/2026 |
-| [#6083](https://github.com/tiann/iDroid/pull/6083) | translations: يترجم آخر موجة مزايا للإيطالية — مدموج 31/12/2026 |
-| [#6082](https://github.com/tiann/iDroid/pull/6082) | translations: يكمل الترجمتين الصينية والفيتنامية — مدموج 31/12/2026 |
-| [#6126](https://github.com/tiann/iDroid/pull/6126) | carplay: يدّي اقتران الواي-فاي مهلة خاصة به، ويسجّل مستمع فشل ناقص — مدموج 31/12/2026 |
-| [#6116](https://github.com/tiann/iDroid/pull/6116) | app/haptics: يقيس المهلة على الساعة المونوتونية — مدموج 31/12/2026 |
-| [#6113](https://github.com/tiann/iDroid/pull/6113) | app/hostprivilege: يعمل ping للمضيف خارج القفل — مدموج 31/12/2026 |
-| [#6112](https://github.com/tiann/iDroid/pull/6112) | app/daemon: يحدّ الرد اللي العميل بيقراه، ويرفض الرد الفاضي — مدموج 31/12/2026 |
-| [#6078](https://github.com/tiann/iDroid/pull/6078) | tests: يغطّي wire بتاع رابطي الساعة الأصلية على الهوست — مدموج 31/12/2026 |
-| [#6077](https://github.com/tiann/iDroid/pull/6077) | tests: يثبّت أسماء مدخلات الـIPA على Payload/ — مدموج 31/12/2026 |
-| [#6073](https://github.com/tiann/iDroid/pull/6073) | kernel/mig: يتعامل مع المهمة اللي الطلب اتبعت لها، مش الرقم اللي في المنفذ — مدموج 31/12/2026 |
 
 ## أدوات
 
