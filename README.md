@@ -1,3 +1,11 @@
+## Selected work
+
+- **A task port went to whoever asked** ([#5900](https://github.com/tiann/iDroid/pull/5900), v0.15.0): a task port is the process, and it was handed out for any pid to any caller. It answers only for the caller's own task now, or for uid 0.
+- **One app could write into another app's bundle** ([#5895](https://github.com/tiann/iDroid/pull/5895), v0.15.0): the path policy protected a Data container but not a bundle. A bundle is protected the same way now.
+- **A malformed image killed the process** ([#5723](https://github.com/tiann/iDroid/pull/5723), v0.15.0): the segment range check never ran for thin images, so a segment past the end of the file ended in SIGBUS. It compares against the file's own size now.
+
+Ten fixes in all, each with the release it shipped in: [work.md](work.md)
+
 Available for work
 
 I fix bugs and ship features in Android/Java and Godot projects.
@@ -20,11 +28,11 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 
 ## مساهمات مدموجة
 
-٩٣ طلب دمج مدموج في مشاريع مفتوحة المصدر:
+١١٠ طلب دمج مدموج في مشاريع مفتوحة المصدر:
 
 - [tiann/iDroid](https://github.com/tiann/iDroid): ٨٠
 - [MEXO-web/nawah](https://github.com/MEXO-web/nawah): ٣
-- مستودعاتي: ١٠
+- مستودعاتي: ٢٧
 
 كلهم إصلاحات صغيرة.
 
