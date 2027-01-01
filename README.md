@@ -20,7 +20,15 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 
 ## مساهمات مدموجة
 
-٨٠ طلب دمج مدموج في [tiann/iDroid](https://github.com/tiann/iDroid)، و١٠٤ في كل المستودعات، كلهم إصلاحات صغيرة بأرقام مقاسة:
+٩٣ طلب دمج مدموج في مشاريع مفتوحة المصدر:
+
+- [tiann/iDroid](https://github.com/tiann/iDroid): ٨٠
+- [MEXO-web/nawah](https://github.com/MEXO-web/nawah): ٣
+- مستودعاتي: ١٠
+
+كلهم إصلاحات صغيرة.
+
+أحدث ٢٠ طلب دمج في iDroid (مختارين، مش القائمة كلها):
 
 | # | الوصف |
 |---:|---|
@@ -43,7 +51,7 @@ Developer. Small, focused fixes and tools in open-source projects: Android/Java 
 | [#6111](https://github.com/tiann/iDroid/pull/6111) | app/kernel: حقل process متطاير وذيل log مايحسبش طوله غلط — مدموج 31/12/2026 |
 | [#6161](https://github.com/tiann/iDroid/pull/6161) | tests: يبعت الـpid لـtask_port_name بعد #5900 — مدموج 31/12/2026 |
 | [#5900](https://github.com/tiann/iDroid/pull/5900) | kernel: يعطي منفذ المهمة للمهمة نفسها أو لـuid 0 فقط — مدموج 31/12/2026 |
-| [#6120](https://github.com/tiann/iDroid/pull/6120) | Malay: يكمل ترجمة الملايوية (131 سلسلة) — مدموج 31/12/2026 |
+| [#6121](https://github.com/tiann/iDroid/pull/6121) | Filipino: يكمل ترجمة الفلبينية (131 سلسلة) — مدموج 31/12/2026 |
 
 ## أدوات
 
