@@ -52,3 +52,18 @@ Open an issue in any of my repos and I'll reply.
 Android · Java · C++ · Python · Git · Linux
 
 بتعلّم: GDScript · Godot 4
+
+## Work with me
+
+**What I do**
+- Find and fix bugs in Android/Java and C, in code I did not write.
+- Systems-level work: the kernel side of iDroid — Mach ports, sandbox paths, file descriptors, the GPU present path.
+- Small Python tools.
+
+**What I don't do**
+- Front-end and web design.
+- Godot games. I am learning it, not selling it.
+- Anything I cannot test. I will say that before I start, not after.
+
+**Reaching me**
+abdoropa505@gmail.com
